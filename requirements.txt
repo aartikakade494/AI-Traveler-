@@ -1,0 +1,7 @@
+streamlit
+google-search-results
+agno
+google-genai
+python-dotenv
+huggingface-hub
+
